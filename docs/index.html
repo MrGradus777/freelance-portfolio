@@ -223,6 +223,26 @@
     border-radius: 8px;
     z-index: 10;
   }
+  /* набор слайдов внутри карточки работы */
+  .card--wide { grid-column: 1 / -1; }
+  .thumbs {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 8px;
+    padding: 10px 10px 0;
+  }
+  .thumbs a { display: block; cursor: zoom-in; }
+  .thumbs img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+  }
+  @media (max-width: 640px) {
+    .thumbs { grid-template-columns: repeat(2, 1fr); }
+    .thumbs a:nth-child(n+3) { display: none; }
+  }
 </style>
 </head>
 <body>
@@ -255,71 +275,47 @@
 <section class="wrap" id="works" aria-labelledby="works-title">
   <div class="section-head">
     <h2 id="works-title">Карточки для маркетплейсов</h2>
-    <p class="hint">Восемь товаров, у каждого — комплект слайдов. Нажмите, чтобы полистать</p>
+    <p class="hint">Пять наборов для магазина одежды на Wildberries: слайды из готовых карточек. Нажмите на слайд, чтобы полистать</p>
   </div>
   <div class="grid">
-    <article class="card">
-      <figure><a href="cards/lino/01.jpg" data-gallery="cards/lino/01.jpg|cards/lino/02.jpg|cards/lino/03.jpg"><img src="cards/lino/01.jpg" alt="Стринги LINO, хлопок 95 %" loading="lazy" decoding="async"></a></figure>
-      <div class="body case"><span class="tag">Одежда</span><h3>Бельё</h3>
-        <p><b>Задача.</b> Снять два страха категории: «видно под одеждой» и «натирает».</p>
-        <p><b>Что сделал.</b> Лямки 8 мм, хлопок 95 % с эластаном, ластовица без синтетики, сетка S–XL.</p>
-        <p><b>Результат.</b> Размер, ткань и посадка видны без открытия описания.</p>
+    <article class="card card--wide">
+      <div class="thumbs"><a href="wb/bryuki/01.jpg" data-gallery="wb/bryuki/01.jpg|wb/bryuki/02.jpg|wb/bryuki/03.jpg|wb/bryuki/04.jpg|wb/bryuki/05.jpg"><img src="wb/bryuki/01.jpg" alt="Брюки прямые, карточка Wildberries" loading="lazy" decoding="async"></a><a href="wb/bryuki/02.jpg" data-gallery="wb/bryuki/01.jpg|wb/bryuki/02.jpg|wb/bryuki/03.jpg|wb/bryuki/04.jpg|wb/bryuki/05.jpg"><img src="wb/bryuki/02.jpg" alt="Брюки прямые, карточка Wildberries" loading="lazy" decoding="async"></a><a href="wb/bryuki/03.jpg" data-gallery="wb/bryuki/01.jpg|wb/bryuki/02.jpg|wb/bryuki/03.jpg|wb/bryuki/04.jpg|wb/bryuki/05.jpg"><img src="wb/bryuki/03.jpg" alt="Брюки прямые, карточка Wildberries" loading="lazy" decoding="async"></a><a href="wb/bryuki/04.jpg" data-gallery="wb/bryuki/01.jpg|wb/bryuki/02.jpg|wb/bryuki/03.jpg|wb/bryuki/04.jpg|wb/bryuki/05.jpg"><img src="wb/bryuki/04.jpg" alt="Брюки прямые, карточка Wildberries" loading="lazy" decoding="async"></a><a href="wb/bryuki/05.jpg" data-gallery="wb/bryuki/01.jpg|wb/bryuki/02.jpg|wb/bryuki/03.jpg|wb/bryuki/04.jpg|wb/bryuki/05.jpg"><img src="wb/bryuki/05.jpg" alt="Брюки прямые, карточка Wildberries" loading="lazy" decoding="async"></a></div>
+      <div class="body case"><span class="tag">Одежда · 7 слайдов</span><h3>Брюки прямые</h3>
+        <p><b>Задача.</b> Показать посадку на модели и снять вопросы про карманы и размеры 56–68.</p>
+        <p><b>Что сделал.</b> Посадка на резинке, карманы в боковых швах, прямой крой от бедра, размерный ряд 56–68 — каждый аргумент отдельным слайдом.</p>
+        <p><b>Результат.</b> Покупатель видит крой, карманы и посадку до открытия описания.</p>
       </div>
     </article>
-    <article class="card">
-      <figure><a href="cards/knives/01.jpg" data-gallery="cards/knives/01.jpg|cards/knives/02.jpg|cards/knives/03.jpg"><img src="cards/knives/01.jpg" alt="Ножи KAYDZO Japan" loading="lazy" decoding="async"></a></figure>
-      <div class="body case"><span class="tag">Посуда</span><h3>Ножи KAYDZO</h3>
-        <p><b>Задача.</b> Показать линейку из трёх ножей и объяснить, за что платят.</p>
-        <p><b>Что сделал.</b> Крупный пакшот, гарантия 25 лет отдельным слайдом, разбор линейки и ухода.</p>
-        <p><b>Результат.</b> Видно разницу моделей и срок, на который рассчитан нож.</p>
+    <article class="card card--wide">
+      <div class="thumbs"><a href="wb/svitshot/01.jpg" data-gallery="wb/svitshot/01.jpg|wb/svitshot/02.jpg|wb/svitshot/03.jpg|wb/svitshot/04.jpg|wb/svitshot/05.jpg"><img src="wb/svitshot/01.jpg" alt="Свитшот оверсайз, карточка Wildberries" loading="lazy" decoding="async"></a><a href="wb/svitshot/02.jpg" data-gallery="wb/svitshot/01.jpg|wb/svitshot/02.jpg|wb/svitshot/03.jpg|wb/svitshot/04.jpg|wb/svitshot/05.jpg"><img src="wb/svitshot/02.jpg" alt="Свитшот оверсайз, карточка Wildberries" loading="lazy" decoding="async"></a><a href="wb/svitshot/03.jpg" data-gallery="wb/svitshot/01.jpg|wb/svitshot/02.jpg|wb/svitshot/03.jpg|wb/svitshot/04.jpg|wb/svitshot/05.jpg"><img src="wb/svitshot/03.jpg" alt="Свитшот оверсайз, карточка Wildberries" loading="lazy" decoding="async"></a><a href="wb/svitshot/04.jpg" data-gallery="wb/svitshot/01.jpg|wb/svitshot/02.jpg|wb/svitshot/03.jpg|wb/svitshot/04.jpg|wb/svitshot/05.jpg"><img src="wb/svitshot/04.jpg" alt="Свитшот оверсайз, карточка Wildberries" loading="lazy" decoding="async"></a><a href="wb/svitshot/05.jpg" data-gallery="wb/svitshot/01.jpg|wb/svitshot/02.jpg|wb/svitshot/03.jpg|wb/svitshot/04.jpg|wb/svitshot/05.jpg"><img src="wb/svitshot/05.jpg" alt="Свитшот оверсайз, карточка Wildberries" loading="lazy" decoding="async"></a></div>
+      <div class="body case"><span class="tag">Одежда · 10 слайдов</span><h3>Свитшот оверсайз «Полынь»</h3>
+        <p><b>Задача.</b> Объяснить, что такое оверсайз, и не отпугнуть размером.</p>
+        <p><b>Что сделал.</b> Оверсайз, свободный крой, хлопок 74 %, размеры 52–66, отдельные слайды про ткань, шов, бирку и образ.</p>
+        <p><b>Результат.</b> Видно, как вещь сидит на модели, и понятно, какой размер брать.</p>
       </div>
     </article>
-    <article class="card">
-      <figure><a href="cards/shower/01.jpg" data-gallery="cards/shower/01.jpg|cards/shower/02.jpg|cards/shower/03.jpg"><img src="cards/shower/01.jpg" alt="Душевая система KAYDZO PREMIUM" loading="lazy" decoding="async"></a></figure>
-      <div class="body case"><span class="tag">Сантехника</span><h3>Душевая система</h3>
-        <p><b>Задача.</b> Объяснить, чем эта система отличается от обычной лейки.</p>
-        <p><b>Что сделал.</b> Термостат 5–38–50 °C, верхний душ и ручная лейка, гарантия 10 лет, Japan.</p>
-        <p><b>Результат.</b> Аргументы разложены по слайдам, а не спрятаны в описании.</p>
+    <article class="card card--wide">
+      <div class="thumbs"><a href="wb/svitshot-rose/01.jpg" data-gallery="wb/svitshot-rose/01.jpg|wb/svitshot-rose/02.jpg|wb/svitshot-rose/03.jpg|wb/svitshot-rose/04.jpg"><img src="wb/svitshot-rose/01.jpg" alt="Свитшот в розовом цвете, карточка Wildberries" loading="lazy" decoding="async"></a><a href="wb/svitshot-rose/02.jpg" data-gallery="wb/svitshot-rose/01.jpg|wb/svitshot-rose/02.jpg|wb/svitshot-rose/03.jpg|wb/svitshot-rose/04.jpg"><img src="wb/svitshot-rose/02.jpg" alt="Свитшот в розовом цвете, карточка Wildberries" loading="lazy" decoding="async"></a><a href="wb/svitshot-rose/03.jpg" data-gallery="wb/svitshot-rose/01.jpg|wb/svitshot-rose/02.jpg|wb/svitshot-rose/03.jpg|wb/svitshot-rose/04.jpg"><img src="wb/svitshot-rose/03.jpg" alt="Свитшот в розовом цвете, карточка Wildberries" loading="lazy" decoding="async"></a><a href="wb/svitshot-rose/04.jpg" data-gallery="wb/svitshot-rose/01.jpg|wb/svitshot-rose/02.jpg|wb/svitshot-rose/03.jpg|wb/svitshot-rose/04.jpg"><img src="wb/svitshot-rose/04.jpg" alt="Свитшот в розовом цвете, карточка Wildberries" loading="lazy" decoding="async"></a></div>
+      <div class="body case"><span class="tag">Одежда · 10 слайдов</span><h3>Свитшот, второй цвет</h3>
+        <p><b>Задача.</b> Сохранить единый стиль линейки при смене цвета.</p>
+        <p><b>Что сделал.</b> Тот же шаблон и та же сетка, поменялись цвет, фон и акценты: линейка читается как один бренд.</p>
+        <p><b>Результат.</b> Две модели выглядят как одна коллекция, а не как два разных товара.</p>
       </div>
     </article>
-    <article class="card">
-      <figure><a href="cards/terra/01.jpg" data-gallery="cards/terra/01.jpg|cards/terra/02.jpg|cards/terra/03.jpg"><img src="cards/terra/01.jpg" alt="Термокружка TERRA 500" loading="lazy" decoding="async"></a></figure>
-      <div class="body case"><span class="tag">Посуда</span><h3>Термокружка TERRA</h3>
-        <p><b>Задача.</b> Вывести главное преимущество на первый экран.</p>
-        <p><b>Что сделал.</b> Цифра «8 часов» крупнее названия, график остывания 95 → 62 °C, разбор крышки.</p>
-        <p><b>Результат.</b> Преимущество считывается сразу, без чтения текста.</p>
+    <article class="card card--wide">
+      <div class="thumbs"><a href="wb/pajama/01.jpg" data-gallery="wb/pajama/01.jpg|wb/pajama/02.jpg|wb/pajama/03.jpg|wb/pajama/04.jpg"><img src="wb/pajama/01.jpg" alt="Пижама, карточка Wildberries" loading="lazy" decoding="async"></a><a href="wb/pajama/02.jpg" data-gallery="wb/pajama/01.jpg|wb/pajama/02.jpg|wb/pajama/03.jpg|wb/pajama/04.jpg"><img src="wb/pajama/02.jpg" alt="Пижама, карточка Wildberries" loading="lazy" decoding="async"></a><a href="wb/pajama/03.jpg" data-gallery="wb/pajama/01.jpg|wb/pajama/02.jpg|wb/pajama/03.jpg|wb/pajama/04.jpg"><img src="wb/pajama/03.jpg" alt="Пижама, карточка Wildberries" loading="lazy" decoding="async"></a><a href="wb/pajama/04.jpg" data-gallery="wb/pajama/01.jpg|wb/pajama/02.jpg|wb/pajama/03.jpg|wb/pajama/04.jpg"><img src="wb/pajama/04.jpg" alt="Пижама, карточка Wildberries" loading="lazy" decoding="async"></a></div>
+      <div class="body case"><span class="tag">Одежда · 7 слайдов</span><h3>Пижама</h3>
+        <p><b>Задача.</b> Показать комплект целиком и снять вопрос ткани.</p>
+        <p><b>Что сделал.</b> Главное фото комплекта, размерный ряд, замеры топа и шорт, ткань и уход, посадка, вид со спины.</p>
+        <p><b>Результат.</b> Понятно, из чего комплект и как он сидит.</p>
       </div>
     </article>
-    <article class="card">
-      <figure><a href="cards/tea/01.jpg" data-gallery="cards/tea/01.jpg|cards/tea/02.jpg|cards/tea/03.jpg"><img src="cards/tea/01.jpg" alt="Чай ASSAM Green, 100 г" loading="lazy" decoding="async"></a></figure>
-      <div class="body case"><span class="tag">Чай</span><h3>Чай ASSAM Green</h3>
-        <p><b>Задача.</b> Показать происхождение и объяснить, как не получить горечь.</p>
-        <p><b>Что сделал.</b> Долина Брахмапутры, профиль вкуса и три способа заварки без горечи.</p>
-        <p><b>Результат.</b> Покупатель понимает вкус и способ заварки до покупки.</p>
-      </div>
-    </article>
-    <article class="card">
-      <figure><a href="cards/nokta/01.jpg" data-gallery="cards/nokta/01.jpg|cards/nokta/02.jpg|cards/nokta/03.jpg"><img src="cards/nokta/01.jpg" alt="Футболка NOKTA Oversize" loading="lazy" decoding="async"></a></figure>
-      <div class="body case"><span class="tag">Одежда</span><h3>Футболка NOKTA</h3>
-        <p><b>Задача.</b> Снять вопрос плотности и размера в оверсайзе.</p>
-        <p><b>Что сделал.</b> 240 г/м², сетка XS–5XL и плотность, из-за которой вещь не просвечивает.</p>
-        <p><b>Результат.</b> Видно, как сидит, и есть чем закрыть вопрос «а не просвечивает».</p>
-      </div>
-    </article>
-    <article class="card">
-      <figure><a href="cards/barra/01.jpg" data-gallery="cards/barra/01.jpg|cards/barra/02.jpg|cards/barra/03.jpg"><img src="cards/barra/01.jpg" alt="Кофе BARRA Brasil Cerrado, 1 кг" loading="lazy" decoding="async"></a></figure>
-      <div class="body case"><span class="tag">Кофе</span><h3>Кофе BARRA</h3>
-        <p><b>Задача.</b> Объяснить свежесть и способ заварки.</p>
-        <p><b>Что сделал.</b> 48 часов свежести после обжарки, профиль вкуса и рецепт заварки.</p>
-        <p><b>Результат.</b> Покупатель знает, что получит, и как это приготовить.</p>
-      </div>
-    </article>
-    <article class="card">
-      <figure><a href="cards/mashanya/01.jpg" data-gallery="cards/mashanya/01.jpg|cards/mashanya/02.jpg|cards/mashanya/03.jpg"><img src="cards/mashanya/01.jpg" alt="Пижама MASHANYA, комплект" loading="lazy" decoding="async"></a></figure>
-      <div class="body case"><span class="tag">Одежда</span><h3>Пижама MASHANYA</h3>
-        <p><b>Задача.</b> Показать комплект целиком и снять вопрос ткани — пижама должна быть не жаркой и не просвечивать.</p>
-        <p><b>Что сделал.</b> Собрал серию: пакшот комплекта, образ на модели, крой верха и низа, отдельный слайд про ткань и уход.</p>
-        <p><b>Результат.</b> Видно крой, посадку и плотность ткани — без открытия описания.</p>
+    <article class="card card--wide">
+      <div class="thumbs"><a href="wb/rich/01.jpg" data-gallery="wb/rich/01.jpg|wb/rich/02.jpg|wb/rich/03.jpg|wb/rich/04.jpg"><img src="wb/rich/01.jpg" alt="Rich-контент для карточки маркетплейса" loading="lazy" decoding="async"></a><a href="wb/rich/02.jpg" data-gallery="wb/rich/01.jpg|wb/rich/02.jpg|wb/rich/03.jpg|wb/rich/04.jpg"><img src="wb/rich/02.jpg" alt="Rich-контент для карточки маркетплейса" loading="lazy" decoding="async"></a><a href="wb/rich/03.jpg" data-gallery="wb/rich/01.jpg|wb/rich/02.jpg|wb/rich/03.jpg|wb/rich/04.jpg"><img src="wb/rich/03.jpg" alt="Rich-контент для карточки маркетплейса" loading="lazy" decoding="async"></a><a href="wb/rich/04.jpg" data-gallery="wb/rich/01.jpg|wb/rich/02.jpg|wb/rich/03.jpg|wb/rich/04.jpg"><img src="wb/rich/04.jpg" alt="Rich-контент для карточки маркетплейса" loading="lazy" decoding="async"></a></div>
+      <div class="body case"><span class="tag">Обложки и фото · 10 макетов</span><h3>Rich-контент</h3>
+        <p><b>Задача.</b> Сделать блок для карточки в формате rich-контента.</p>
+        <p><b>Что сделал.</b> Обложки под разные подачи, фото товара в интерьере, блок с посадкой. Всё в одной сетке.</p>
+        <p><b>Результат.</b> Магазин выглядит цельно внутри карточки.</p>
       </div>
     </article>
   </div>
